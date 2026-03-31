@@ -102,3 +102,10 @@ This project is licensed under the Apache License, Version 2.0.
 
 Unless required by applicable law or agreed to in writing, the software is distributed on an `AS IS` basis, without
 warranties or conditions of any kind.
+
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-31
